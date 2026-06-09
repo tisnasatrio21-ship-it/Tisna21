@@ -1,0 +1,6 @@
+{
+  "name": "Cut & Fill Infra Nusantara",
+  "description": "High-performance enterprise 2D/3D GIS Mapping, Volumetric calculations, and Fleet Management for heavy civil engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
